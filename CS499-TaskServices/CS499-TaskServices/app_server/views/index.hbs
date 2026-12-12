@@ -1,0 +1,82 @@
+<div class="container">
+  <header>
+    <h1>{{title}}</h1>
+    <p>Refactored from CS 320 Java TaskService into Node.js, Express, MongoDB, &amp; RESTful API</p>
+  </header>
+
+  <div id="status-banner" class="banner hidden"></div>
+
+  <!-- Authentication Panel (Category Three: Databases & Security) -->
+  <section class="panel" id="auth-panel">
+    <div class="toolbar">
+      <h2>Account Authentication</h2>
+      <span id="auth-status">Not logged in (Read-only mode)</span>
+    </div>
+
+    <form id="auth-form">
+      <div class="field">
+        <label for="auth-username">Username</label>
+        <input type="text" id="auth-username" required placeholder="Enter username" />
+      </div>
+      <div class="field">
+        <label for="auth-password">Password (Min 8 characters)</label>
+        <input type="password" id="auth-password" minlength="8" required placeholder="Enter password" />
+      </div>
+      <div class="actions">
+        <button type="submit" id="login-btn" class="btn primary">Log In</button>
+        <button type="button" id="register-btn" class="btn secondary">Register</button>
+      </div>
+    </form>
+
+    <div id="logged-in-controls" class="actions hidden">
+      <button type="button" id="logout-btn" class="btn delete">Log Out</button>
+    </div>
+  </section>
+
+  <!-- Task Form Panel -->
+  <section class="panel">
+    <h2 id="form-heading">Add New Task</h2>
+    <form id="task-form">
+      <div class="field">
+        <label for="taskID">Task ID (Max 10 chars, Immutable)</label>
+        <input type="text" id="taskID" maxlength="10" required placeholder="e.g., 101" />
+      </div>
+      <div class="field">
+        <label for="taskName">Task Name (Max 20 chars)</label>
+        <input type="text" id="taskName" maxlength="20" required placeholder="e.g., Module 4 Review" />
+      </div>
+      <div class="field">
+        <label for="taskDescription">Task Description (Max 50 chars)</label>
+        <input type="text" id="taskDescription" maxlength="50" required placeholder="e.g., Convert Java classes to Express REST API" />
+      </div>
+      <div class="actions">
+        <button type="submit" id="save-btn" class="btn primary">Create Task</button>
+        <button type="button" id="cancel-btn" class="btn secondary hidden">Cancel</button>
+      </div>
+    </form>
+  </section>
+
+  <!-- Task List Panel -->
+  <section class="panel">
+    <div class="toolbar">
+      <h2>Task List</h2>
+      <input type="text" id="search-id" placeholder="Find exact Task ID..." />
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th>Task ID</th>
+          <th>Task Name</th>
+          <th>Task Description</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="tasks-tbody">
+        <tr><td colspan="4" class="empty">No tasks stored.</td></tr>
+      </tbody>
+    </table>
+  </section>
+</div>
+
+
+
