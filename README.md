@@ -16,7 +16,10 @@ Hello, I am Amethyst Long. I first studied computer science and earned my associ
 
 * Data Structures and Algorithms: In CS 300, comparing how different structures behave as data grows taught me to weigh speed, memory, and sort order before writing code. Picking between a list, a hash table, and an ordered tree comes down to whether a task needs simple storage, fast unordered lookup, or sorted results and range searches. I used this concept when picking a binary search tree for this project.
 
-* Software Engineering and Databases: Coursework in CS 465 taught me full-stack development and how to keep screens, routes, validation rules, and database schemas separate so a change in one place does not break another. 
+* Software Engineering and Databases: Coursework in CS 465 taught me full-stack development and how to keep screens, routes, validation rules, and database schemas separate so a change in one place does not break another.
+
+* Security: Over the program, security became a starting habit instead of a last step. Protecting user accounts and private records, especially in healthcare and pharmacy where privacy laws cover patient data, means checking inputs on the server, salting and hashing passwords, locking edits to signed-in users, and keeping secrets out of public repositories. 
+
 
 # Code Review
 https://youtu.be/_OkNrHrRAsw
