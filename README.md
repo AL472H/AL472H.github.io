@@ -27,13 +27,13 @@ The technical artifacts linked below follow one java console application from CS
 
 # Code Review video link
 
-[Code Review Video on YouTube](https://youtu.be/_OkNrHrRAsw)
+[Code Review Video on YouTube] https://youtu.be/_OkNrHrRAsw 
 
 # Enhancement One: Software Design and Engineering
 
 In this enhancement, I refactored the Eclipse Java console application in Visual Studio code into separated app_server (Handlebars UI) and app_api (RESTful GET, POST, PUT, and DELETE) layers with private class fields, frozen TASK_CONSTRAINTS, and Express validation middleware. (Course Outcome 4) 
 
-* [Original CS 320 Java Artifact](https://github.com/AL472H/AL472H.github.io/tree/main/TaskServicesModule4)
+* [Original CS 320 Java Artifact] https://github.com/AL472H/AL472H.github.io/tree/main/TaskServicesModule4
 * [Enhanced Full-Stack Project Folder](https://github.com/AL472H/AL472H.github.io/tree/main/CS499-TaskServices/CS499-TaskServices)
 * [Software Design and Engineering Narrative](narratives/narrative1.pdf)
 
