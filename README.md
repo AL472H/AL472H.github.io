@@ -33,8 +33,8 @@ The technical artifacts linked below follow one java console application from CS
 
 In this enhancement, I refactored the Eclipse Java console application in Visual Studio code into separated app_server (Handlebars UI) and app_api (RESTful GET, POST, PUT, and DELETE) layers with private class fields, frozen TASK_CONSTRAINTS, and Express validation middleware. (Course Outcome 4) 
 
-* [Original CS 320 Java Artifact](https://github.com)
-* [Enhanced Full-Stack Project Folder](https://github.com)
+* [Original CS 320 Java Artifact](https://github.com/AL472H/AL472H.github.io/tree/main/TaskServicesModule4)
+* [Enhanced Full-Stack Project Folder](https://github.com/AL472H/AL472H.github.io/tree/main/CS499-TaskServices/CS499-TaskServices)
 * [Software Design and Engineering Narrative](narratives/narrative1.pdf)
 
 # Enhancement Two: Algorithms and Data Structures
@@ -42,14 +42,14 @@ In this enhancement, I refactored the Eclipse Java console application in Visual
 In this enhancement, I replaced the O(n) sequential ArrayList with a custom Binary Search Tree (TaskBST.js) ordered by unique taskID, adding O(log n) average lookups, ascending in-order traversal, range-pruned prefix search, three-case deletion, and recursive tree depth metrics (Course Outcome 3).
 
 * [Algorithms and Data Structures Narrative](narratives/narrative2.pdf)
-* [Binary Search Tree](https://github.com)
+* [Binary Search Tree](https://github.com/AL472H/AL472H.github.io/blob/main/CS499-TaskServices/CS499-TaskServices/app_api/models/TaskBST.js)
 
 # Enhancement Three: Databases
 
 In this enhancement, I added persistent MongoDB storage via Mongoose with startup BST hydration (hydrateBST), salted PBKDF2-SHA512 password hashing, one-hour JWT authentication guarding POST, PUT, and DELETE endpoints, XSS output escaping, and environment-isolated configuration (Course Outcome 5).
 
 * [Databases Narrative](narratives/narrative3.pdf)
-* [Models and Schemas](https://github.com)
-* [Auth and Validation Middleware](https://github.com)
+* [Models and Schemas](https://github.com/AL472H/AL472H.github.io/tree/main/CS499-TaskServices/CS499-TaskServices/app_api/models)
+* [Auth and Validation Middleware](https://github.com/AL472H/AL472H.github.io/tree/main/CS499-TaskServices/CS499-TaskServices/app_api/middleware)
 
 
