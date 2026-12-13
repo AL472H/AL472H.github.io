@@ -20,6 +20,18 @@ Hello, I am Amethyst Long. I first studied computer science and earned my associ
 
 * Security: Over the program, security became a starting habit instead of a last step. Protecting user accounts and private records, especially in healthcare and pharmacy where privacy laws cover patient data, means checking inputs on the server, salting and hashing passwords, locking edits to signed-in users, and keeping secrets out of public repositories. 
 
+## How the artifacts fit together
 
-# Code Review
+The technical artifacts linked below follow one java console application from CS 320, module 4 as I developed it into a full stack web application in Visual Studio Code. A code review video opens the portfolio by walking through the original java classes and pointing out hardcoded length limits, public setters that bypassed validation, linear list searches, and volatile memory storage. The three enhancements then build directly on each other: separating the Handlebars UI and RESTful Express routes with private class fields and validation middleware, replacing sequential list searches with a custom Binary Search Tree for ordered lookups and prefix searches, and adding MongoDB persistence backed by salted password hashing and token-based route checks.
+
+
+# Code Review video link
 https://youtu.be/_OkNrHrRAsw
+
+# Enhancement One: Software Design and Engineering
+In this enhancement I refactored the eclipse Java console application in Visual Studio code into separated app_server (Handlebars UI) and app_api (RESTful GET,POST, PUT, and DELETE) layers with private class fields, frozen TASK_CONSTRAINTS, and Express validation middleware.  
+
+* [Original CS 320 Java Artifact](TaskServicesModule4)
+* [Enhanced Full-Stack Project Folder](CS499-TaskServices/CS499-TaskServices)
+* [Software Design and Engineering Narrative](narratives/narrative1.pdf)
+
